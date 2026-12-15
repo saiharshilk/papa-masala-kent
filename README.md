@@ -14,7 +14,13 @@ steel-plate favorites pedestal.
 
 ## Lighthouse (mobile, live URL)
 
-<!-- LIGHTHOUSE -->
+Measured 2026-12-14 with Lighthouse (default mobile emulation, simulated throttling), two runs on the live URL:
+
+| Performance | Accessibility | Best Practices | SEO |
+|---|---|---|---|
+| **97–99** | **100** | **100** | 66 (noindex on purpose) |
+
+LCP 1.5–1.9 s · TBT 30–40 ms · CLS ≤ 0.01
 
 SEO is 66 while `noindex` is on, because that is the point of the flag. With `isApprovedByOwner: true`,
 a local build scores **SEO 100**.
